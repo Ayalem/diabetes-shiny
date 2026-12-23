@@ -1,0 +1,9 @@
+.metric,.estimator,.estimate
+accuracy,binary,0.7402597402597403
+sensitivity,binary,0.44642857142857145
+specificity,binary,0.9081632653061225
+precision,binary,0.7352941176470589
+f_meas,binary,0.5555555555555557
+roc_auc,binary,0.8299927113702624
+pr_auc,binary,0.7211574106266553
+brier_class,binary,0.16456265279106486
